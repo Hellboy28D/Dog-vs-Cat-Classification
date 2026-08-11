@@ -23,10 +23,10 @@ print(file_names)
 
 # Disply dog image
 img = mpimg.imread('')
-plt.imshow(img)
+imgplt = plt.imshow(img)
 plt.show()
 
 # Disply cat image
 img = mpimg.imread('')
-plt.imshow(img)
+imgplt = plt.imshow(img)
 plt.show()
