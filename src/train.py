@@ -69,3 +69,30 @@ for i in range(2000):
     
     else:
         labels.append(0)
+
+print(filenames[0:5])
+print(len(filenames))
+
+values, counts = np.unique(labels, return_count = True)
+print(values)
+print(counts)
+
+
+import cv2
+import glob
+
+image_directory = ''
+image_extension = ['png', 'png']
+files = []
+
+[files.extend(glob.glob(image_directory + '*.' + e)) for e in image_extension]
+dof_cat_images = np.asarray([cv2.imread(file)for file in files])
+
+print(dog_cat_images)
+
+X = dog_cat_images
+Y = np.array(labels)
+
+X_train, X_test, Y_train, Y_test = train_test_split(X,Y, test_size = 0.2, random_state = 2)
+print(X.shape, X_train.shape , X_test.shape)
+
